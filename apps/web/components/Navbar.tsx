@@ -6,7 +6,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Heart } from "lucide-react";
 
-const links = [
+type NavigationLink = readonly [label: string, href: string];
+
+const links: readonly NavigationLink[] = [
   ["Home", "/"], ["About Us", "/about"], ["Our Initiatives", "/initiatives"],
   ["Our Projects", "/projects"], ["Gallery", "/gallery"], ["Contact", "/contact"]
 ];

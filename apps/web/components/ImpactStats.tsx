@@ -16,7 +16,10 @@ export default function ImpactStats() {
   useEffect(() => {
     const node = ref.current;
     if (!node) return;
-    const observer = new IntersectionObserver(([entry]) => { if (entry.isIntersecting) setVisible(true); }, { threshold: .25 });
+    const observer = new IntersectionObserver((entries) => {
+      const entry = entries[0];
+      if (entry?.isIntersecting) setVisible(true);
+    }, { threshold: .25 });
     observer.observe(node);
     return () => observer.disconnect();
   }, []);

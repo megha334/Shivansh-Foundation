@@ -2,7 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import { Heart, Mail, MapPin, Phone } from "lucide-react";
 
-const quick = [
+type NavigationLink = readonly [label: string, href: string];
+
+const quick: readonly NavigationLink[] = [
   ["Home", "/"],
   ["About Us", "/about"],
   ["Our Initiatives", "/initiatives"],
