@@ -25,7 +25,7 @@ const items = [
     sub: "Gau Seva",
     desc: "गौवंश का संरक्षण, घायल गायों का उपचार और सुरक्षित आश्रय की व्यवस्था।",
     detail: "Care • Protection • Compassion",
-    img: "photo-1596293646302-da94cd4e4bac",
+    img: "/GauSeva.jpg",
     icon: Heart,
   },
   {
@@ -34,7 +34,7 @@ const items = [
     sub: "Bhojan Seva",
     desc: "जरूरतमंद परिवारों, बुजुर्गों और असहाय लोगों तक निःशुल्क भोजन पहुँचाना।",
     detail: "Food • Care • Humanity",
-    img: "photo-1547592180-85f173990554",
+    img: "/BhojanSeva.jpg",
     icon: Utensils,
   },
   {
@@ -43,7 +43,7 @@ const items = [
     sub: "Jal Seva",
     desc: "स्वच्छ पेयजल, शीतल जल प्याऊ और जल संरक्षण के लिए निरंतर प्रयास।",
     detail: "Water • Life • Sustainability",
-    img: "photo-1548839140-29a749e1cf4d",
+    img: "/JalSeva.jpg",
     icon: Droplets,
   },
   {
@@ -52,7 +52,7 @@ const items = [
     sub: "Swasthya Seva",
     desc: "निःशुल्क स्वास्थ्य शिविर, चिकित्सा सहायता और जरूरतमंदों का उपचार।",
     detail: "Health • Wellness • Support",
-    img: "photo-1576091160399-112ba8d25d1d",
+    img: "/SwasthyaSeva.jpg",
     icon: Stethoscope,
   },
   {
@@ -61,7 +61,7 @@ const items = [
     sub: "Vriddh Jan Seva",
     desc: "वृद्धजनों के सम्मान, देखभाल और दैनिक आवश्यकताओं में सहयोग।",
     detail: "Respect • Dignity • Care",
-    img: "photo-1511632765486-a01980e01a18",
+    img: "/VriddhSeva.jpg",
     icon: HandHeart,
   },
   {
@@ -70,7 +70,7 @@ const items = [
     sub: "Shiksha Seva",
     desc: "जरूरतमंद बच्चों को शिक्षा, पुस्तकें और बेहतर भविष्य के अवसर।",
     detail: "Education • Learning • Future",
-    img: "photo-1503676260728-1c00da094a0b",
+    img: "/Siksha.jpg",
     icon: BookOpen,
   },
   {
@@ -79,7 +79,7 @@ const items = [
     sub: "Adhyatmik Dharm Jagran",
     desc: "सत्संग, धार्मिक आयोजन, संस्कार और आध्यात्मिक जागरूकता का प्रसार।",
     detail: "Faith • Values • Spirituality",
-    img: "photo-1604608672516-3d4c8f4b7f4b",
+    img: "/AdhyatmikSeva.jpg",
     icon: Sparkles,
   },
 ]
@@ -213,7 +213,7 @@ export default function Initiatives() {
                   {/* Image */}
                   <div className="relative h-40 shrink-0 overflow-hidden sm:h-36 lg:h-40">
                     <Image
-                      src={`https://images.unsplash.com/${item.img}?auto=format&fit=crop&w=800&q=85`}
+                      src={item.img}
                       alt={item.sub}
                       fill
                       sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 25vw"
@@ -280,7 +280,7 @@ export default function Initiatives() {
         {/* Donation Banner */}
         <div className="relative mt-5 flex min-h-[145px] items-center justify-center overflow-hidden rounded-2xl bg-[#243B2B] px-5 py-6 shadow-md md:mt-6 md:min-h-[155px]">
           <Image
-            src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1800&q=85"
+            src="/Together.jpg"
             alt="Supporting communities"
             fill
             sizes="100vw"

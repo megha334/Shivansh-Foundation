@@ -61,7 +61,7 @@ export default function AboutFoundation() {
           >
             <div className="relative overflow-hidden rounded-[3px]">
               <Image
-                src="https://images.unsplash.com/photo-1546445317-29f4545e9d53?auto=format&fit=crop&w=1200&q=90"
+                src="/About-Cow.jpg"
                 alt="Cows receiving care at a sanctuary"
                 width={1000}
                 height={850}

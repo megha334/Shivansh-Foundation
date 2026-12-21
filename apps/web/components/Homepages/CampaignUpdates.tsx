@@ -13,8 +13,7 @@ const initiatives = [
     number: "01",
     desc: "गौवंश का संरक्षण, घायल गायों का उपचार और सुरक्षित आश्रय की व्यवस्था।",
     detail: "Care • Protection • Compassion",
-    image:
-      "https://images.unsplash.com/photo-1596293646302-da94cd4e4bac?w=1000&q=85",
+    image: "/GauSeva.jpg",
     href: "/initiatives",
   },
   {
@@ -23,8 +22,7 @@ const initiatives = [
     number: "02",
     desc: "जरूरतमंद परिवारों, बुजुर्गों और असहाय लोगों तक निःशुल्क भोजन पहुँचाना।",
     detail: "Food • Care • Humanity",
-    image:
-      "https://images.unsplash.com/photo-1547592180-85f173990554?w=1000&q=85",
+    image: "/BhojanSeva.jpg",
     href: "/initiatives",
   },
   {
@@ -33,8 +31,7 @@ const initiatives = [
     number: "03",
     desc: "स्वच्छ पेयजल, शीतल जल प्याऊ और जल संरक्षण के लिए निरंतर प्रयास।",
     detail: "Water • Life • Sustainability",
-    image:
-      "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=1000&q=85",
+    image: "/JalSeva.jpg",
     href: "/initiatives",
   },
   {
@@ -43,8 +40,7 @@ const initiatives = [
     number: "04",
     desc: "निःशुल्क स्वास्थ्य शिविर, चिकित्सा सहायता और जरूरतमंदों का उपचार।",
     detail: "Health • Wellness • Support",
-    image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000&q=85",
+    image: "/SwasthyaSeva.jpg",
     href: "/initiatives",
   },
   {
@@ -53,8 +49,7 @@ const initiatives = [
     number: "05",
     desc: "वृद्धजनों के सम्मान, देखभाल और दैनिक आवश्यकताओं में सहयोग।",
     detail: "Respect • Dignity • Care",
-    image:
-      "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=1000&q=85",
+    image: "/VriddhSeva.jpg",
     href: "/initiatives",
   },
   {
@@ -63,8 +58,7 @@ const initiatives = [
     number: "06",
     desc: "जरूरतमंद बच्चों को शिक्षा, पुस्तकें और बेहतर भविष्य के अवसर।",
     detail: "Education • Learning • Future",
-    image:
-      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1000&q=85",
+    image: "/Siksha.jpg",
     href: "/initiatives",
   },
   {
@@ -73,8 +67,7 @@ const initiatives = [
     number: "07",
     desc: "सत्संग, धार्मिक आयोजन, संस्कार और आध्यात्मिक जागरूकता का प्रसार।",
     detail: "Faith • Values • Spirituality",
-    image:
-      "https://images.unsplash.com/photo-1604608672516-3d4c8f4b7f4b?w=1000&q=85",
+    image: "/Together.jpg",
     href: "/initiatives",
   },
 ]

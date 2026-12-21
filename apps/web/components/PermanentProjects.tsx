@@ -19,7 +19,7 @@ const projects = [
     title: "Shivansh Gaushala & Gau Seva Dham Hospital",
     tag: "Our Flagship Project",
     desc: "A sanctuary dedicated to protecting and caring for abandoned and injured cattle, with a veterinary hospital, recovery sheds and round-the-clock care.",
-    img: "photo-1546445317-29f4545e9d53",
+    img: "/GauSeva.jpg",
     icon: Heart,
     reverse: false,
   },
@@ -27,7 +27,7 @@ const projects = [
     title: "24/7 Animal Rescue Ambulance",
     tag: "Emergency Animal Care",
     desc: "Our rescue team responds to distressed and injured animals, bringing emergency assistance and veterinary care closer to every life.",
-    img: "photo-1516467508483-a7212febe31a",
+    img: "/AnimalRescue.jpg",
     icon: Ambulance,
     reverse: true,
   },
@@ -101,7 +101,7 @@ export default function PermanentProjects() {
                 {/* Project Image */}
                 <div className="relative min-h-[220px] overflow-hidden md:min-h-[290px]">
                   <Image
-                    src={`https://images.unsplash.com/${project.img}?auto=format&fit=crop&w=1100&q=85`}
+                    src={project.img}
                     alt={project.title}
                     fill
                     sizes="(max-width: 767px) 100vw, 50vw"

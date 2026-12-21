@@ -1,6 +1,6 @@
-import HeroSection from "@/components/HeroSection";
-import HomeCarousel from "@/components/HomeCarousel";
-import CampaignUpdates from "@/components/CampaignUpdates";
+import HeroSection from "@/components/Homepages/HeroSection";
+import HomeCarousel from "@/components/Homepages/HomeCarousel";
+import CampaignUpdates from "@/components/Homepages/CampaignUpdates";
 
 export default function HomePage() {
   return (
